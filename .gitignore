@@ -1,0 +1,60 @@
+## .NET / Visual Studio
+
+# Build nəticələri
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio faylları
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# NuGet
+*.nupkg
+**/packages/*
+!**/packages/build/
+.nuget/
+
+# Build alətlərinin cache-i
+.vs/
+BundleArtifacts/
+obj/
+*.pdb
+
+# ASP.NET Core spesifik
+appsettings.Development.json
+appsettings.*.local.json
+
+# EF Core Migration-lar QALMALIDIR — YALNIZ bunları ignore ETMƏ
+# (aşağıdakı sətir default-dur, migration-lar üçün istisna yoxdur)
+
+# Test nəticələri
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# Secrets (əgər User Secrets istifadə etsən)
+secrets.json
+*.pfx
+
+# OS-a aid fayllar
+.DS_Store
+Thumbs.db
+
+# ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
